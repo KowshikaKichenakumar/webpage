@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+
+.close-icon {
+    font-size: 28px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 6px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress {
+    width: 20%;
+    height: 100%;
+    background: #ff007f;
+}
+
+.step-text {
+    margin-left: 20px;
+    font-size: 14px;
+    color: #444;
+}
+
+.form-card {
+    background: #ffeefd;
+    padding: 40px 60px;
+    min-height: 80vh;
+}
+
+.label {
+    font-size: 15px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.input {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.row {
+    display: flex;
+    gap: 30px;
+}
+
+.col {
+    flex: 1;
+}
+
+.date-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.date-input input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+}
+
+.icon {
+    font-size: 20px;
+    color: #555;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.info-text {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+#back {
+    border: 1px solid #ccc;
+    background: #ff0088;
+    padding: 12px 25px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#continueBtn {
+    background: #ff0088;
+    color: white;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+}
+
+
+
+
+

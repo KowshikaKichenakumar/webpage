@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Form</title>
+    <link rel="stylesheet" href="index2.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Top Close & Progress -->
+    <div class="top-bar">
+        <span class="close-icon">✕</span>
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        <span class="step-text">Step 1 of 9</span>
+    </div>
+
+    <div class="form-card">
+
+        <label class="label">Occasion</label>
+        <select class="input">
+            <option>Select your occasion</option>
+        </select>
+
+        <div class="row">
+            <div class="col">
+                <label class="label">Arrival Date</label>
+                <div class="input date-input">
+                    <span class="icon">📅</span>
+                    <input type="date">
+                </div>
+            </div>
+
+            <div class="col">
+                <label class="label">Departure Date</label>
+                <div class="input date-input">
+                    <span class="icon">📅</span>
+                    <input type="date">
+                </div>
+            </div>
+        </div>
+
+        <label class="checkbox">
+            <input type="checkbox"> I'm flexible by a few days
+        </label>
+
+        <p class="info-text">Flexible dates help us find the best resort packages for you.</p>
+
+        <div class="buttons">
+            <button id="back">← Back</button>
+            <button id="continueBtn">Continue</button>
+        </div>
+    </div>
+
+</div>
+ <script src="index.js"></script>
+
+</body>
+</html>
